@@ -7,10 +7,10 @@ On our own  - 1 question (preferably hard)
 (A total of 4 per day approx.)
 
 ## Week #1
-12th , 13th ,14th, 15th, 16th,17th 18th
+12th , 13th ,14th, 15th, 16th, 17th 18th
 Red Black Trees
 
-## Week # 2
+## Week #2
 19th ,  20th,  21st,  22nd, 23rd,   24th
 Suffix Trees
 AVL
